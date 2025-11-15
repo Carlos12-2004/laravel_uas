@@ -1,0 +1,56 @@
+/* General body styling */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    background-color: #f0f8ff; /* Light blue background */
+    color: #333333; /* Dark text color */
+}
+
+/* Header styling */
+header {
+    background-color: #b8b13c; /* Green background */
+    color: white;
+    padding: 20px 0;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Logo styling */
+.logo img {
+    display: block;
+    margin: 0 auto;
+    width: 100px; /* Adjust logo size */
+    border-radius: 50%; /* Circular logo */
+    border: 2px solid white; /* White border */
+}
+
+/* Main content styling */
+main {
+    margin: 20px;
+    padding: 15px;
+    background-color: #ffffff; /* White background for contrast */
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* List styling */
+ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+}
+
+li {
+    font-size: 18px;
+    margin: 10px 0;
+    background-color: #e7f9e7; /* Light green background */
+    padding: 10px;
+    border-radius: 5px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    color: #333333;
+}
+
+li:hover {
+    background-color: #c8ebc8; /* Darker green on hover */
+}
